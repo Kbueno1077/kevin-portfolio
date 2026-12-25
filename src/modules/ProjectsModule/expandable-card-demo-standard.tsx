@@ -42,9 +42,9 @@ type Filter = "All" | ProjectCategory;
 function categoryLabel(category: ProjectCategory): string {
   switch (category) {
     case "Client / Professional":
-      return "Client work";
+      return "Enterprise work";
     case "Founder / WorkInWeb":
-      return "Studio";
+      return "Client work";
     case "Personal / Demos":
       return "Independent";
     default: {
@@ -57,9 +57,9 @@ function categoryLabel(category: ProjectCategory): string {
 function categoryBlurb(category: ProjectCategory): string {
   switch (category) {
     case "Client / Professional":
-      return "Production systems for airlines, video, and product teams.";
+      return "Daily production work for airlines, video, and product teams.";
     case "Founder / WorkInWeb":
-      return "SaaS, client sites, and tools from WorkInWeb.";
+      return "Landing pages and websites built for clients.";
     case "Personal / Demos":
       return "Web and mobile products designed and shipped independently.";
     default: {

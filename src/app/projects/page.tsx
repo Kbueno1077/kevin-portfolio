@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Selected work by Kevin Bueno — client products, founder projects at WorkInWeb, and independent web and mobile apps across React, Next.js, and TypeScript.",
+    "Selected work by Kevin Bueno — enterprise products, client websites, and independent web and mobile apps across React, Next.js, and TypeScript.",
 };
 
 export default async function Projects({
@@ -24,7 +24,7 @@ export default async function Projects({
           Projects
         </h1>
         <p className="mt-4 max-w-2xl text-center md:text-left text-neutral-400 text-sm md:text-base leading-relaxed">
-          Client products first, then studio work and independent apps. Open a
+          Enterprise work first, then client work and independent apps. Open a
           card for the story, stack, and links.
         </p>
       </header>

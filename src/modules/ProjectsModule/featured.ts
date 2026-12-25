@@ -21,7 +21,7 @@ export const featuredProjects: FeaturedProject[] = [
     imgSrc: "/projects/Pros.jpg",
     imageClass: "object-cover object-center",
     wellClass: "bg-white",
-    label: "Client · Front10",
+    label: "Enterprise · Front10",
   },
   {
     title: "EZ2 Chart",
@@ -29,7 +29,7 @@ export const featuredProjects: FeaturedProject[] = [
     imgSrc: "/projects/ez-charts.png",
     imageClass: "object-contain object-center scale-[2.25]",
     wellClass: "bg-black",
-    label: "Studio · WorkInWeb",
+    label: "Independent",
   },
   {
     title: "Olympus Dominoes",
