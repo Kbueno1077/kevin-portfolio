@@ -231,37 +231,6 @@ export const cards: Card[] = [
   },
 
   {
-    id: "EZ2 Chart",
-    title: "EZ2 Chart",
-    description: "WorkInWeb - Full SaaS",
-    summary: "AI SaaS that turns text and files into charts, with auth, billing, and a no-code editor.",
-    first: "WorkInWeb",
-    category: "Founder / WorkInWeb",
-    featured: true,
-    imgSrc: "/projects/ez-charts.png",
-    ctaText: "Go to Product",
-    ctaText2: "Details",
-    ctaLink: "https://ez2chart.kbueno-studio.com",
-    tech: ["Next.js", "Convex", "Stripe", "Better Auth", "Vercel"],
-    imageClassSmall: "object-cover object-center scale-110",
-    imageClassBig: "object-cover object-center scale-110",
-    imageWellClass: "bg-black",
-    content: (technologies: string[]) => {
-      return (
-        <div>
-          <p>
-            Ez2Chart is a full-stack SaaS that turns text and files into charts
-            using AI and a no-code editor. Users can chat with an AI to generate
-            and refine visualizations or use the Manual Studio for direct
-            editing.
-          </p>
-          <br />{" "}
-        </div>
-      );
-    },
-  },
-
-  {
     id: "The Florida Clinics Aesthetic",
     title: "The Florida Clinics Aesthetic",
     description: "Website of an Aesthetic Clinic",
@@ -467,6 +436,116 @@ export const cards: Card[] = [
   },
 
   {
+    id: "EZ2 Chart",
+    title: "EZ2 Chart",
+    description: "Evolution of EZ Data View",
+    summary: "Evolution of EZ Data View — AI charts from text and files, with auth, billing, and a no-code editor.",
+    first: "Personal Demos",
+    category: "Personal / Demos",
+    imgSrc: "/projects/ez-charts.png",
+    ctaText: "Go to Product",
+    ctaText2: "Details",
+    ctaLink: "https://ez2chart.kbueno-studio.com",
+    tech: ["Next.js", "Convex", "Stripe", "Better Auth", "Vercel"],
+    imageClassSmall: "object-cover object-center scale-110",
+    imageClassBig: "object-cover object-center scale-110",
+    imageWellClass: "bg-black",
+    content: (technologies: string[]) => {
+      return (
+        <div>
+          <p>
+            EZ2 Chart is the evolution of EZ Data View. It grew from a
+            customizable web chart builder into a full-stack product that turns
+            text and files into charts using AI and a no-code editor. Users can
+            chat with an AI to generate and refine visualizations or use the
+            Manual Studio for direct editing.
+          </p>
+          <br />{" "}
+        </div>
+      );
+    },
+  },
+
+  {
+    id: "EZ - Data View",
+    description: "Earlier chart project",
+    title: "EZ - Data View",
+    summary: "Customizable charts on the web — the project EZ2 Chart evolved from.",
+    category: "Personal / Demos",
+    imgSrc: "/projects/ez-charts.png",
+    ctaText: "Live Demo",
+    ctaText2: "Details",
+    ctaLink: [
+      "https://ezdataview.kbueno-studio.com/",
+      "https://github.com/Kbueno1077/ezdataview",
+    ],
+    ctaTexts: ["Live Demo", "GitHub"],
+
+    tech: ["React.js", "Next.js", "TypeScript", "Hero UI", "Charts", "Zustand"],
+    imageClassSmall: "object-cover object-center scale-110",
+    imageClassBig: "object-cover object-center",
+    content: (technologies: string[]) => {
+      return (
+        <div>
+          <p>
+            EZ Data View is the earlier chart builder that EZ2 Chart evolved
+            from. Build and customize charts on the web with ease.
+          </p>
+          <br />{" "}
+          <div>
+            {technologies.map((tech, idx) => (
+              <Fragment key={tech}>
+                <span className="text-colorAccent">{tech}</span>
+                {idx !== technologies.length - 1 && ", "}
+              </Fragment>
+            ))}{" "}
+          </div>
+        </div>
+      );
+    },
+  },
+
+  {
+    id: "Snappy Kit",
+    title: "Snappy Kit",
+    category: "Personal / Demos",
+    first: "Personal Demos",
+    imgSrc: "/projects/snappy-kit.png",
+    description: "Independent product",
+    summary:
+      "Privacy-first image and diff toolkit that runs entirely in the browser.",
+    ctaText: "Live Demo",
+    ctaText2: "Details",
+    ctaLink: "https://snappykit.kbueno-studio.com",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Web APIs"],
+    imageClassSmall: "object-cover object-center",
+    imageClassBig: "object-cover object-center",
+    imageWellClass: "bg-black",
+    content: (technologies: string[]) => {
+      return (
+        <div>
+          <p>
+            Snappy Kit is a free, privacy-first toolkit for images and diffs:
+            compress, resize, convert, crop, remove backgrounds, paint and erase,
+            plus image and structured text diffs. Everything runs in the
+            browser &mdash; files stay on your device.
+          </p>
+          <br />
+          <div>
+            {technologies.map((tech, idx) => (
+              <Fragment key={tech}>
+                <span className="text-colorAccent">{tech}</span>
+                {idx !== technologies.length - 1 && ", "}
+              </Fragment>
+            ))}{" "}
+          </div>
+          <br />
+        </div>
+      );
+    },
+  },
+
+  {
     id: "Lumidraw",
     title: "Lumidraw",
     category: "Personal / Demos",
@@ -521,47 +600,6 @@ export const cards: Card[] = [
             Rankings de Emilio is a Spanish-language showcase for video game
             rankings: highlights, scores, and short takes on standout titles
             &mdash; built as a small, fast site deployed on Vercel.
-          </p>
-          <br />
-          <div>
-            {technologies.map((tech, idx) => (
-              <Fragment key={tech}>
-                <span className="text-colorAccent">{tech}</span>
-                {idx !== technologies.length - 1 && ", "}
-              </Fragment>
-            ))}{" "}
-          </div>
-          <br />
-        </div>
-      );
-    },
-  },
-
-  {
-    id: "Snappy Kit",
-    title: "Snappy Kit",
-    category: "Founder / WorkInWeb",
-    featured: true,
-    first: "WorkInWeb",
-    imgSrc: "/projects/snappy-kit.png",
-    description: "WorkInWeb Product",
-    summary:
-      "Privacy-first image and diff toolkit that runs entirely in the browser.",
-    ctaText: "Live Demo",
-    ctaText2: "Details",
-    ctaLink: "https://snappykit.kbueno-studio.com",
-    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Web APIs"],
-    imageClassSmall: "object-cover object-center",
-    imageClassBig: "object-cover object-center",
-    imageWellClass: "bg-black",
-    content: (technologies: string[]) => {
-      return (
-        <div>
-          <p>
-            Snappy Kit is a free, privacy-first toolkit for images and diffs:
-            compress, resize, convert, crop, remove backgrounds, paint and erase,
-            plus image and structured text diffs. Everything runs in the
-            browser &mdash; files stay on your device.
           </p>
           <br />
           <div>
@@ -710,41 +748,6 @@ export const cards: Card[] = [
             original content for any purpose, demonstrating LLM integration and
             streaming generation with the Vercel AI SDK.
           </p>
-          <br />{" "}
-          <div>
-            {technologies.map((tech, idx) => (
-              <Fragment key={tech}>
-                <span className="text-colorAccent">{tech}</span>
-                {idx !== technologies.length - 1 && ", "}
-              </Fragment>
-            ))}{" "}
-          </div>
-        </div>
-      );
-    },
-  },
-
-  {
-    id: "EZ - Data View",
-    description: "Personal Project",
-    title: "EZ - Data View",
-    category: "Personal / Demos",
-    imgSrc: "/projects/ez-charts.png",
-    ctaText: "Live Demo",
-    ctaText2: "Details",
-    ctaLink: [
-      "https://ezdataview.kbueno-studio.com/",
-      "https://github.com/Kbueno1077/ezdataview",
-    ],
-    ctaTexts: ["Live Demo", "GitHub"],
-
-    tech: ["React.js", "Next.js", "TypeScript", "Hero UI", "Charts", "Zustand"],
-    imageClassSmall: "object-cover object-center scale-110",
-    imageClassBig: "object-cover object-center",
-    content: (technologies: string[]) => {
-      return (
-        <div>
-          <p>Build your charts on the web with ease. Customizable Charts</p>
           <br />{" "}
           <div>
             {technologies.map((tech, idx) => (
