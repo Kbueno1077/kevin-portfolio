@@ -667,53 +667,6 @@ export const cards: Card[] = [
   },
 
   {
-    id: "Con10th",
-    description: "Personal Project",
-    title: "Con10th",
-    category: "Personal / Demos",
-    imgSrc: "/projects/con10th.svg",
-    ctaText: "Live Demo",
-    ctaText2: "Details",
-    ctaLink: [
-      "https://con10th.kbueno-studio.com/",
-      "https://github.com/Kbueno1077/con10th",
-    ],
-    ctaTexts: ["Live Demo", "GitHub"],
-
-    tech: [
-      "React.js",
-      "Next.js",
-      "TypeScript",
-      "AI",
-      "Vercel AI SDK",
-      "Gemini",
-    ],
-    imageClassSmall: "object-contain object-center bg-white",
-    imageClassBig: "object-contain object-center bg-white",
-    content: (technologies: string[]) => {
-      return (
-        <div>
-          <p>
-            Con10th is a platform that turns ideas into engaging content in
-            seconds. The AI-powered editor helps you create high-quality,
-            original content for any purpose, demonstrating LLM integration and
-            streaming generation with the Vercel AI SDK.
-          </p>
-          <br />{" "}
-          <div>
-            {technologies.map((tech, idx) => (
-              <Fragment key={tech}>
-                <span className="text-colorAccent">{tech}</span>
-                {idx !== technologies.length - 1 && ", "}
-              </Fragment>
-            ))}{" "}
-          </div>
-        </div>
-      );
-    },
-  },
-
-  {
     id: "FormMe",
     title: "FormMe",
     category: "Personal / Demos",
