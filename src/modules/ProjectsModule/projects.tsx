@@ -333,63 +333,23 @@ export const cards: Card[] = [
   },
 
   {
-    id: "Gallo Express",
-    title: "Gallo Express",
-    description: "E-commerce website for commercial goods",
-    first: "WorkInWeb",
-    category: "Founder / WorkInWeb",
-    imgSrc: "/projects/galloexpress/galloexpress.png",
-    ctaText: "Go to Website",
-    ctaText2: "Details",
-    ctaLink: "https://galloexpress.com/",
-    tech: ["React", "TypeScript", "TailwindCSS", "Next.js"],
-    imageClassSmall: "object-cover object-center",
-    imageClassBig: "object-cover object-center",
-    content: (technologies: string[]) => {
-      return (
-        <div>
-          <p>
-            E-commerce website for commercial goods and handling logistics of
-            the business.
-          </p>
-          <br />{" "}
-          <div>
-            {technologies.map((tech, idx) => (
-              <Fragment key={tech}>
-                <span className="text-colorAccent">{tech}</span>
-                {idx !== technologies.length - 1 && ", "}
-              </Fragment>
-            ))}{" "}
-          </div>
-        </div>
-      );
-    },
-  },
-
-  {
     id: "Beer Warehouse",
     title: "Beer Warehouse",
-    description: "Web App and Mobile App (Demo)",
+    description: "Web Demo",
     summary: "Personal beer journal with AI-powered discovery.",
     first: "Personal Demos",
     category: "Personal / Demos",
     featured: true,
 
     imgSrc: "/projects/beer-warehouse.png",
-    ctaText: "Go to Product",
+    ctaText: "Live Demo",
     ctaText2: "Details",
-    ctaLink: [
-      "https://beer-warehouse.kbueno-studio.com/en",
-      "https://github.com/Kbueno1077/beer-warehouse-rn",
-    ],
-    ctaTexts: ["Live Demo", "GitHub"],
+    ctaLink: "https://beer-warehouse.kbueno-studio.com/en",
 
     tech: [
       "React.js",
       "Next.js",
       "TypeScript",
-      "React Native",
-      "Expo",
       "NextUI",
       "TailwindCSS",
       "NextAuth",
@@ -411,15 +371,6 @@ export const cards: Card[] = [
             also with Gen AI to search and provide info of other beers as you
             browse for them in a store. Friends can check the information and
             create their own accounts to store theirs.
-          </p>
-          <br />
-          <p>
-            I created a mobile app for the beer warehouse. It was a personal
-            project that I worked on I used React Native, Cloudinary to store
-            media and Xata for data. The app was designed to be a simple and
-            user-friendly interface for ordering and managing my beer
-            collection, inspired by the web application and with a similar stack
-            of technologies.
           </p>
           <br />{" "}
           <div>

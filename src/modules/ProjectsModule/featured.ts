@@ -45,6 +45,6 @@ export const featuredProjects: FeaturedProject[] = [
     imgSrc: "/projects/beer-warehouse.png",
     imageClass: "object-cover object-center",
     wellClass: "bg-[#f3ead8]",
-    label: "Independent · Web + mobile",
+    label: "Independent · Web",
   },
 ];
